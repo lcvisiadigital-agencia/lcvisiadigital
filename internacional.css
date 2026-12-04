@@ -1,0 +1,95 @@
+/* =====================================================================
+   Página "Brasileiros no exterior" — mesma linguagem visual da home
+   (carrega depois de style.css e só estende componentes)
+   ===================================================================== */
+
+.section { padding: 90px 0; border-top: 1px solid var(--line); }
+.section.is-soft { background: var(--bg-soft); }
+.section-head { max-width: 680px; }
+.section-head h2 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 700; margin-top: 4px; }
+.section-head p.lead { margin-top: 14px; font-size: 1.02rem; }
+.section-head.center { margin: 0 auto; text-align: center; }
+
+/* faixa de pontos fortes */
+.trust { border-top: 1px solid var(--line); background: #fff; }
+.trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.trust-stat { padding: 34px 24px; border-left: 1px solid var(--line); }
+.trust-stat:first-child { border-left: none; padding-left: 0; }
+.trust-stat strong { display: block; font-family: var(--font-display); font-size: 1.9rem; font-weight: 700; letter-spacing: -0.01em; }
+.trust-stat strong span { background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.trust-stat > span { display: block; margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); }
+@media (max-width: 760px) {
+  .trust-grid { grid-template-columns: 1fr; }
+  .trust-stat { border-left: none; padding-left: 0; padding-right: 0; border-top: 1px solid var(--line); }
+  .trust-stat:first-child { border-top: none; }
+}
+
+/* diferenciais */
+.value-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.value-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-md); padding: 26px 22px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.value-card:hover { box-shadow: 0 16px 36px -18px rgba(15, 23, 42, 0.2); transform: translateY(-2px); }
+.value-icon {
+  width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(124, 58, 237, 0.12)); color: var(--primary); margin-bottom: 18px;
+}
+.value-icon svg { width: 22px; height: 22px; }
+.value-card h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 10px; }
+.value-card p { font-size: 0.9rem; }
+@media (max-width: 1080px) { .value-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .value-grid { grid-template-columns: 1fr; } }
+
+/* países */
+.country-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.country-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 28px 26px;
+  display: flex; flex-direction: column; gap: 10px; transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+.country-card:hover { box-shadow: 0 20px 44px -22px rgba(15, 23, 42, 0.2); transform: translateY(-2px); border-color: var(--primary); }
+.country-tag { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.country-card h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.25; }
+.country-card p { font-size: 0.92rem; }
+.country-cities { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding-left: 0; margin-bottom: 0; }
+.country-cities li { font-size: 0.76rem; font-family: var(--font-mono); color: var(--text-muted); background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; }
+@media (max-width: 980px) { .country-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .country-grid { grid-template-columns: 1fr; } }
+
+/* nichos de brasileiros no exterior */
+.biz-grid { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; list-style: none; padding: 0; }
+.biz-grid li {
+  border: 1px solid var(--line); border-radius: var(--radius-md); padding: 18px 20px; background: #fff;
+}
+.biz-grid strong { display: block; font-family: var(--font-display); font-size: 0.98rem; font-weight: 600; color: var(--ink); }
+.biz-grid span { display: block; margin-top: 6px; font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; }
+@media (max-width: 980px) { .biz-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .biz-grid { grid-template-columns: 1fr; } }
+
+/* como funciona */
+.process-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; list-style: none; padding: 0; }
+.process-step { padding-top: 20px; border-top: 1px solid var(--line); }
+.process-num { font-family: var(--font-mono); font-size: 0.85rem; color: var(--primary); }
+.process-step h3 { font-size: 1.05rem; font-weight: 600; margin: 10px 0 8px; }
+.process-step p { font-size: 0.92rem; }
+@media (max-width: 980px) { .process-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .process-grid { grid-template-columns: 1fr; } }
+
+/* observação de portfólio */
+.portfolio-note {
+  margin-top: 32px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+  border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px 24px; background: #fff;
+}
+.portfolio-note p { font-size: 0.94rem; max-width: 640px; }
+.portfolio-note a { font-weight: 600; color: var(--primary); text-decoration: none; white-space: nowrap; }
+.portfolio-note a:hover { text-decoration: underline; }
+
+.final-note { margin: 22px 0 0 !important; font-size: 0.88rem !important; color: #94a3b8 !important; }
+.final-note a { color: #cbd5e1; }
+.final-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.btn-ghost-dark { border-color: rgba(255, 255, 255, 0.28); color: #fff; background: transparent; }
+.btn-ghost-dark:hover { border-color: #fff; color: #fff; }
+
+/* faixa de atendimento (substitui a grade de países) */
+.atend-strip { padding: 34px 0; }
+.atend-line { text-align: center; font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 0; }

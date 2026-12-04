@@ -1,0 +1,21 @@
+# Redirecionamentos 301 das URLs antigas do WordPress (Cloudflare Pages)
+/avaliacao-gratuita / 301
+/avaliacao-gratuita/ / 301
+/internacional /prestacao-de-servico-internacional/ 301
+/internacional/ /prestacao-de-servico-internacional/ 301
+/home / 301
+/home/ / 301
+/sitemap_index.xml /sitemap.xml 301
+/wp-sitemap.xml /sitemap.xml 301
+/post-sitemap.xml /sitemap.xml 301
+/page-sitemap.xml /sitemap.xml 301
+/category/criacao-de-sites /blog/?categoria=criacao-de-sites 301
+/category/criacao-de-sites/ /blog/?categoria=criacao-de-sites 301
+/category/seo-local /blog/?categoria=seo-local 301
+/category/seo-local/ /blog/?categoria=seo-local 301
+/category/google-meu-negocio /blog/?categoria=google-perfil-da-empresa 301
+/category/google-meu-negocio/ /blog/?categoria=google-perfil-da-empresa 301
+/category/* /blog/ 301
+/author/* /blog/ 301
+/feed /blog/ 301
+/feed/ /blog/ 301

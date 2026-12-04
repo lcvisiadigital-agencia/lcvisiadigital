@@ -1,0 +1,6 @@
+# robots.txt — LC Visia Digital
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://lcvisiadigital.com.br/sitemap.xml
