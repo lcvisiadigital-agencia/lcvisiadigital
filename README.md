@@ -1,4 +1,4 @@
-# LC Visia Digital — site estático (HTML, CSS e JavaScript)
+# LC Visia Digital — Site Institucional estático (HTML, CSS e JavaScript)
 
 ## O que tem na pasta
 
